@@ -1,0 +1,16 @@
+{
+  "name": "rm-management",
+  "private": true,
+  "type": "module",
+  "description": "RM Management — Prisma Compute API server + Prisma Postgres (Free 2GB)",
+  "scripts": {
+    "build": "node --check server.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
